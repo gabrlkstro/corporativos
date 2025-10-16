@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Resultado</h1>
+    <p>Olá, {{nome}}!</p>
+
+    {% if kekkei == "sharingan" %}
+    <p>
+        Você acertou a primeira questão!
+    </p>
+    {% else %}
+    <p>
+        Você errou a primeira questão!
+    </p>
+
+    {% endif %}
+
+    {% if liberacao == "fogo"%}
+    <p>
+        Você acertou a segunda questão!
+    </p>
+    {% else %}
+    <p>
+        Você errou a segunda questão
+    </p>
+    {% endif %}
+</body>
+</html>

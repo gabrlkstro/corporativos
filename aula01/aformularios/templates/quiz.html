@@ -1,0 +1,45 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz</title>
+</head>
+<body>
+    <h1>Quiz de Gabs</h1>
+    <form action="{% url 'resposta' %}" method="post">
+        {% csrf_token %}
+        <p>
+            Nome:
+            <input type="text" name="nome" />
+        </p>
+
+        <img src="{% static 'imgs/sasuke.jpg' %}" alt="" width="400px">
+    
+        <p>
+            Qual a kekkei genkai do clã de Sasuke?<br>
+            <input type="radio" name="kekkei" value="byakugan">
+            Byakugan <br>
+            <input type="radio" name="kekkei" value="sharingan">
+            Sharingan <br>
+            <input type="radio" name="kekkei" value="madeira">
+            Liberação de Madeira <br>
+        </p>
+
+        <p>
+            E qual a liberação elementar?<br>
+            <input type="radio" name="liberacao" value="ar">
+            Ar <br>
+            <input type="radio" name="liberacao" value="gelo">
+            Gelo <br>
+            <input type="radio" name="liberacao" value="fogo">
+            Fogo <br>
+        </p>
+
+        <p>
+            <input type="submit" value="Enviar">
+        </p>
+    </form>
+</body>
+</html>
